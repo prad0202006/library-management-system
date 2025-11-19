@@ -63,13 +63,11 @@ Built with a **simple interface**, it ensures an easy workflow for both libraria
 
 ---
 
-## 📷 Screenshots *(optional)*
+## 📷 Screenshots
 
 | Home Page       | Books Page         | Members Page        |
 |-----------------|--------------------|---------------------|
 | ![Home](https://via.placeholder.com/250x150.png?text=Home+Page) | ![Books](https://via.placeholder.com/250x150.png?text=Books+List) | ![Members](https://via.placeholder.com/250x150.png?text=Members+Page) |
-
-*(You can replace these placeholders with your real screenshots later)*  
 
 ---
 
